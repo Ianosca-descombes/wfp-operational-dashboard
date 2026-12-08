@@ -1,0 +1,947 @@
+[
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food réceptionné par le BT",
+    "Unité": "MT",
+    "Valeur": 8000.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux autres BTs",
+    "Unité": "MT",
+    "Valeur": 7000.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux CPs",
+    "Unité": "MT",
+    "Valeur": 3850.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux Ecoles",
+    "Unité": "MT",
+    "Valeur": 1970.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux centres de Nutrition",
+    "Unité": "MT",
+    "Valeur": 496.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Valeur Moyenne annuelle d'articles NFI réceptionné par le BT",
+    "Unité": "USD",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle de CBT transférée aux Ménages",
+    "Unité": "USD",
+    "Valeur": 241455.064194009
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle de CBT transférée aux écoles",
+    "Unité": "USD",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle des cartes SCOPES distribués",
+    "Unité": "NBRE",
+    "Valeur": 25000.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Valeur des équipements assignés au BT",
+    "Unité": "USD",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Nombre de véhicules affectés au BT",
+    "Unité": "NBRE",
+    "Valeur": 8.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Stock Moyen annuel de carburant réceptionné",
+    "Unité": "LITRE",
+    "Valeur": 14000.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Ressources Humaines",
+    "Ressource": "Nombre de membres du personnel du PAM",
+    "Unité": "NBRE",
+    "Valeur": 21.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Ressources Humaines",
+    "Ressource": "Nombre de membres du personnel affecté par les vendors (ayant 2 vendors en doublon)",
+    "Unité": "NBRE",
+    "Valeur": 1.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Sécurité et Conformité",
+    "Ressource": "Validité Moyenne des extincteurs installés au BT",
+    "Unité": "ANNEE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Sécurité et Conformité",
+    "Ressource": "Validité Moyenne des extincteurs installés au Magasin",
+    "Unité": "ANNEE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de RRT installés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 7.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de RRT planifiés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 1.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre des écoles avec systeme de clean cooking (mini RRT)",
+    "Unité": "NBRE",
+    "Valeur": 8.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de FARNE installés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 22.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de FARNE planifiés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 10.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre cumulé de Ménages ciblés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 11694.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre cumulé des élèves servis à travers le BT",
+    "Unité": "NBRE",
+    "Valeur": 69141.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre écoles couvertes par les opérations du BT",
+    "Unité": "NBRE",
+    "Valeur": 200.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de CP distribution opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 5.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de CP TPM opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 2.0
+  },
+  {
+    "BT_Name": "Fort Dauphin",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de transporteurs opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 21.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food réceptionné par le BT",
+    "Unité": "MT",
+    "Valeur": 4804.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux autres BTs",
+    "Unité": "MT",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux CPs",
+    "Unité": "MT",
+    "Valeur": 4873.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux Ecoles",
+    "Unité": "MT",
+    "Valeur": 2040.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux centres de Nutrition",
+    "Unité": "MT",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Valeur Moyenne annuelle d'articles NFI réceptionné par le BT",
+    "Unité": "USD",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle de CBT transférée aux Ménages",
+    "Unité": "USD",
+    "Valeur": 2038786.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle de CBT transférée aux écoles",
+    "Unité": "USD",
+    "Valeur": 867002.3173691296
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle des cartes SCOPES distribués",
+    "Unité": "NBRE",
+    "Valeur": 26850.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Valeur des équipements assignés au BT",
+    "Unité": "USD",
+    "Valeur": 865092.38
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Nombre de véhicules affectés au BT",
+    "Unité": "NBRE",
+    "Valeur": 7.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Stock Moyen annuel de carburant réceptionné",
+    "Unité": "LITRE",
+    "Valeur": 7200.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Ressources Humaines",
+    "Ressource": "Nombre de membres du personnel du PAM",
+    "Unité": "NBRE",
+    "Valeur": 23.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Ressources Humaines",
+    "Ressource": "Nombre de membres du personnel affecté par les vendors (ayant 2 vendors en doublon)",
+    "Unité": "NBRE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Sécurité et Conformité",
+    "Ressource": "Validité Moyenne des extincteurs installés au BT",
+    "Unité": "ANNEE",
+    "Valeur": 3.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Sécurité et Conformité",
+    "Ressource": "Validité Moyenne des extincteurs installés au Magasin",
+    "Unité": "ANNEE",
+    "Valeur": 3.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de RRT installés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 1.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de RRT planifiés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 3.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre des écoles avec systeme de clean cooking (mini RRT)",
+    "Unité": "NBRE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de FARNE installés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 2.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de FARNE planifiés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 26.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre cumulé de Ménages ciblés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 664.983
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre cumulé des élèves servis à travers le BT",
+    "Unité": "NBRE",
+    "Valeur": 43637.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre écoles couvertes par les opérations du BT",
+    "Unité": "NBRE",
+    "Valeur": 118.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de CP distribution opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 4.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de CP TPM opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 3.0
+  },
+  {
+    "BT_Name": "Manakara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de transporteurs opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 7.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food réceptionné par le BT",
+    "Unité": "MT",
+    "Valeur": 7547.638
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux autres BTs",
+    "Unité": "MT",
+    "Valeur": 6460.92
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux CPs",
+    "Unité": "MT",
+    "Valeur": 3865.1
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux Ecoles",
+    "Unité": "MT",
+    "Valeur": 1709.134
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux centres de Nutrition",
+    "Unité": "MT",
+    "Valeur": 994.885
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Valeur Moyenne annuelle d'articles NFI réceptionné par le BT",
+    "Unité": "USD",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle de CBT transférée aux Ménages",
+    "Unité": "USD",
+    "Valeur": 165359.6211819578
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle de CBT transférée aux écoles",
+    "Unité": "USD",
+    "Valeur": 812132.0269988435
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle des cartes SCOPES distribués",
+    "Unité": "NBRE",
+    "Valeur": 17903.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Valeur des équipements assignés au BT",
+    "Unité": "USD",
+    "Valeur": 772156.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Nombre de véhicules affectés au BT",
+    "Unité": "NBRE",
+    "Valeur": 8.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Stock Moyen annuel de carburant réceptionné",
+    "Unité": "LITRE",
+    "Valeur": 8000.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Ressources Humaines",
+    "Ressource": "Nombre de membres du personnel du PAM",
+    "Unité": "NBRE",
+    "Valeur": 29.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Ressources Humaines",
+    "Ressource": "Nombre de membres du personnel affecté par les vendors (ayant 2 vendors en doublon)",
+    "Unité": "NBRE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Sécurité et Conformité",
+    "Ressource": "Validité Moyenne des extincteurs installés au BT",
+    "Unité": "ANNEE",
+    "Valeur": 1.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Sécurité et Conformité",
+    "Ressource": "Validité Moyenne des extincteurs installés au Magasin",
+    "Unité": "ANNEE",
+    "Valeur": 1.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de RRT installés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 3.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de RRT planifiés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 2.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre des écoles avec systeme de clean cooking (mini RRT)",
+    "Unité": "NBRE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de FARNE installés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 17.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de FARNE planifiés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 21.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre cumulé de Ménages ciblés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 30368.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre cumulé des élèves servis à travers le BT",
+    "Unité": "NBRE",
+    "Valeur": 70520.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre écoles couvertes par les opérations du BT",
+    "Unité": "NBRE",
+    "Valeur": 156.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de CP distribution opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 2.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de CP TPM opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 1.0
+  },
+  {
+    "BT_Name": "Toliara",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de transporteurs opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 18.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food réceptionné par le BT",
+    "Unité": "MT",
+    "Valeur": 8000.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux autres BTs",
+    "Unité": "MT",
+    "Valeur": 7000.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux CPs",
+    "Unité": "MT",
+    "Valeur": 3850.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux Ecoles",
+    "Unité": "MT",
+    "Valeur": 1970.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux centres de Nutrition",
+    "Unité": "MT",
+    "Valeur": 496.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Valeur Moyenne annuelle d'articles NFI réceptionné par le BT",
+    "Unité": "USD",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle de CBT transférée aux Ménages",
+    "Unité": "USD",
+    "Valeur": 43265.508308361
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle de CBT transférée aux écoles",
+    "Unité": "USD",
+    "Valeur": 326487.43344825285
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle des cartes SCOPES distribués",
+    "Unité": "NBRE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Valeur des équipements assignés au BT",
+    "Unité": "USD",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Nombre de véhicules affectés au BT",
+    "Unité": "NBRE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Stock Moyen annuel de carburant réceptionné",
+    "Unité": "LITRE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Ressources Humaines",
+    "Ressource": "Nombre de membres du personnel du PAM",
+    "Unité": "NBRE",
+    "Valeur": 22.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Ressources Humaines",
+    "Ressource": "Nombre de membres du personnel affecté par les vendors (ayant 2 vendors en doublon)",
+    "Unité": "NBRE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Sécurité et Conformité",
+    "Ressource": "Validité Moyenne des extincteurs installés au BT",
+    "Unité": "ANNEE",
+    "Valeur": 2.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Sécurité et Conformité",
+    "Ressource": "Validité Moyenne des extincteurs installés au Magasin",
+    "Unité": "ANNEE",
+    "Valeur": 2.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de RRT installés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 13.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de RRT planifiés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 13.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre des écoles avec systeme de clean cooking (mini RRT)",
+    "Unité": "NBRE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de FARNE installés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 20.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de FARNE planifiés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 18.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre cumulé de Ménages ciblés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 43104.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre cumulé des élèves servis à travers le BT",
+    "Unité": "NBRE",
+    "Valeur": 244726.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre écoles couvertes par les opérations du BT",
+    "Unité": "NBRE",
+    "Valeur": 523.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de CP distribution opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 3.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de CP TPM opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 3.0
+  },
+  {
+    "BT_Name": "Ambovombe",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de transporteurs opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 23.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food réceptionné par le BT",
+    "Unité": "MT",
+    "Valeur": 4503.478
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux autres BTs",
+    "Unité": "MT",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux CPs",
+    "Unité": "MT",
+    "Valeur": 3861.647
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux Ecoles",
+    "Unité": "MT",
+    "Valeur": 888.215
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Stock Moyen annuel de Food livré aux centres de Nutrition",
+    "Unité": "MT",
+    "Valeur": 967.897
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Logistique alimentaire",
+    "Ressource": "Valeur Moyenne annuelle d'articles NFI réceptionné par le BT",
+    "Unité": "USD",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle de CBT transférée aux Ménages",
+    "Unité": "USD",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle de CBT transférée aux écoles",
+    "Unité": "USD",
+    "Valeur": 181202.83
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Assistance monétaire (CBT) et Digitalisation",
+    "Ressource": "Valeur annuelle des cartes SCOPES distribués",
+    "Unité": "NBRE",
+    "Valeur": 43000.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Valeur des équipements assignés au BT",
+    "Unité": "USD",
+    "Valeur": 464970.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Nombre de véhicules affectés au BT",
+    "Unité": "NBRE",
+    "Valeur": 7.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Actifs et Moyens Opérationnels",
+    "Ressource": "Stock Moyen annuel de carburant réceptionné",
+    "Unité": "LITRE",
+    "Valeur": 21000.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Ressources Humaines",
+    "Ressource": "Nombre de membres du personnel du PAM",
+    "Unité": "NBRE",
+    "Valeur": 23.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Ressources Humaines",
+    "Ressource": "Nombre de membres du personnel affecté par les vendors (ayant 2 vendors en doublon)",
+    "Unité": "NBRE",
+    "Valeur": 2.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Sécurité et Conformité",
+    "Ressource": "Validité Moyenne des extincteurs installés au BT",
+    "Unité": "ANNEE",
+    "Valeur": 2.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Sécurité et Conformité",
+    "Ressource": "Validité Moyenne des extincteurs installés au Magasin",
+    "Unité": "ANNEE",
+    "Valeur": 2.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de RRT installés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 3.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de RRT planifiés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre des écoles avec systeme de clean cooking (mini RRT)",
+    "Unité": "NBRE",
+    "Valeur": 0.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de FARNE installés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 6.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Résilience Communautaire et Adaptation Climatique",
+    "Ressource": "Nombre de FARNE planifiés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 6.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre cumulé de Ménages ciblés dans la circonscription du BT",
+    "Unité": "NBRE",
+    "Valeur": 21071.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre cumulé des élèves servis à travers le BT",
+    "Unité": "NBRE",
+    "Valeur": 63192.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre écoles couvertes par les opérations du BT",
+    "Unité": "NBRE",
+    "Valeur": 212.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de CP distribution opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 3.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de CP TPM opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 1.0
+  },
+  {
+    "BT_Name": "Ampanihy",
+    "Secteur": "Couverture Programmatique et Bénéficiaires",
+    "Ressource": "Nombre de transporteurs opérant sur les activités du BT",
+    "Unité": "NBRE",
+    "Valeur": 4.0
+  }
+]
